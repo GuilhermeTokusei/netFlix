@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETFLIX</title>
+    
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            color: white;
+            font-family: sans-serif;
+        }
+
+        body{
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        img{
+            height: 100px;
+        }
+
+        .caixa{
+            display: flex;
+            flex-direction: column; 
+        }
+        h1{
+        color: white;
+        display: flex;
+        justify-content: center;
+        font-size: 50px;
+        }
+        .carrosel{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            border: white;
+            gap: 10px;
+        }
+        .bloco{
+            height: 100px;
+            width: 80px;
+            border-radius: 10px;
+            border: solid white 1px;
+     
+        }
+        .verde{
+            background-color: green;
+        }
+
+        .azul{
+            background-color: blue;
+        }
+
+        .amarelo{
+            background-color: yellow;
+        }
+
+        .vermelho{
+            background-color: red;
+        }
+
+        p{
+           color: white; 
+        }
+        .botao{
+           color: white;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           padding: 10px;
+           margin: 5px;
+           border: 1px solid white;
+        }
+
+
+       
+    </style>
+</head>
+<body>
+    <header>
+      <div>
+        <img src="./imagem/images.png" alt="">
+      </div>
+    </header>
+    <main>
+        <div class="caixa">
+            <h1>Who's watching?</h1>
+            <section class="carrosel">
+                <div class="card">
+                    <div class="bloco vermelho"></div>
+                    <p>profile 1</p>
+                </div>
+                <div class="card">
+                    <div class="bloco verde"></div>
+                    <p>profile 2</p>
+                </div>
+                <div class="card">
+                    <div class="bloco azul"></div>
+                    <p>profile 3</p>
+                </div>
+                <div class="card">
+                    <div class="bloco amarelo"></div>
+                    <p>profile 4</p>
+                </div>                
+            </section>    
+            
+        </div>
+        <div class="botao"><p>Manage Profile</p></div>
+    </main> 
+    
+</body>
+</html>
