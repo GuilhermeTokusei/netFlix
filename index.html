@@ -12,6 +12,12 @@
             color: white;
             font-family: sans-serif;
         }
+        main{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+        }
 
         body{
             background-color: black;
@@ -26,6 +32,7 @@
         .caixa{
             display: flex;
             flex-direction: column; 
+            gap: 20px;
         }
         h1{
         color: white;
@@ -52,6 +59,7 @@
             width: 80px;
             border-radius: 10px;
             border: solid white 1px;
+            
      
         }
         .verde{
@@ -73,14 +81,22 @@
         p{
            color: white; 
         }
-        .botao{
-           color: white;
+        #gerenciar{
+            background-color: aliceblue;
+           
            display: flex;
            justify-content: center;
            align-items: center;
            padding: 10px;
            margin: 5px;
-           border: 1px solid white;
+           border-radius: 10px;
+           
+        }
+        #gerenciar p{
+            color: black;
+        }
+        .p-card{
+            font-weight: 600;
         }
 
 
@@ -99,24 +115,23 @@
             <section class="carrosel">
                 <div class="card">
                     <div class="bloco vermelho"></div>
-                    <p>profile 1</p>
+                    <p class="p-card">profile 1</p>
                 </div>
                 <div class="card">
                     <div class="bloco verde"></div>
-                    <p>profile 2</p>
+                    <p class="p-card">profile 2</p>
                 </div>
                 <div class="card">
                     <div class="bloco azul"></div>
-                    <p>profile 3</p>
+                    <p class="p-card">profile 3</p>
                 </div>
                 <div class="card">
                     <div class="bloco amarelo"></div>
-                    <p>profile 4</p>
+                    <p class="p-card">profile 4</p>
                 </div>                
-            </section>    
-            
+            </section>              
         </div>
-        <div class="botao"><p>Manage Profile</p></div>
+        <div id="gerenciar"><p>Manage Profile</p></div>
     </main> 
     
 </body>
